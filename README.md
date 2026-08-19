@@ -1,5 +1,7 @@
+
+
 ### palette
-Inspire from [EarthView](https://earthview.withgoogle.com) from Google.
+Inspired by [EarthView](https://earthview.withgoogle.com) from Google.
 
 Using 3rd party [ColorThiefSwift](https://github.com/yamoridon/ColorThiefSwift) to generate palette.
 
